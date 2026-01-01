@@ -1,0 +1,226 @@
+body{
+	margin: 0;
+	padding: 0;
+	font-family: Helvetica, Arial, sans-serif;
+	background-color: black;}
+
+
+.main-content{
+	background-image: url(plane.jpg);
+	background-size: contain;
+	background-position: center;
+	background-repeat: no-repeat;
+	width: 100vw;
+	height:100vh;
+	position: relative;
+  /*no static values in responsive design we should use vw vh */
+
+
+
+.header{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 30px 20px;
+}
+
+}
+#logo{ 
+width:175px;
+
+
+
+}
+.top-menu{
+	float: right;
+	margin-top: 0px;
+	margin-right: 20px;
+}
+.top-menu img {
+	margin-left: 20px;
+}
+
+.thunder{
+	position: absolute;
+	top:100px;
+	left: 40px;
+		width: 500px;}
+
+	.thunder {
+		z-index: 3;
+	}	
+	/* fixed issues with z-index by showing where is the text located(ctrl+shift+i) */
+.thunder h1 { color: #3DC6EF;
+	font-size: 2.5em;
+    font-weight: 100;
+    margin-bottom: 20px;
+
+}
+.thunder P { 
+color:#d1d1d1; 
+font-size: 13 px;
+margin-bottom: 20px;
+line-height: 140%;}
+
+.thunder button{
+	color:#3DC6EF ;
+	font-size: 0.9 em;
+	background-color: black;
+	border: 2px solid #3DC6EF;
+	padding:  8px;
+}
+/* when mouse put on the bottom the functions changed*/
+.thunder button:hover{
+	background-color: #3DC6EF;
+	color: black;
+}
+
+.middle-bar{
+	height: 100px;
+	margin-top: 290px;
+	width: 100%;
+	position: absolute;
+	/*background-color: white;*/
+}
+.right-br{
+	width: 69%;
+	height: 100px;
+	background-color: #007db8;
+	float: right;
+	margin-top: 290px;
+}
+.left-br{
+	width: 21%;
+	height:100px;
+	background-color: #007db8;
+	float: left;
+	margin-top: 290px;
+}
+
+.middle-bar-content{
+	padding: 0;
+	margin-top: 300px;
+	position: absolute;
+	width: 69%;
+	height: 100px;
+	left: 22.5%;}
+	
+	
+
+.middle-bar-content li{
+	width: 110px;
+	list-style: none;
+	float: left;
+	margin-right: 20PX;
+
+	
+	
+}
+
+.middle-bar-content img{
+	width: 50%;
+	margin-left: 22px;
+}
+
+.middle-bar-content span{
+	color: #ffffff;
+	font-size: 0.60em;}
+	#FLA span {
+	margin-left: 20px;}
+
+
+#IT {
+	margin-top: 5px;
+}
+
+	#CONV span{
+margin-left: 10px;
+	}
+
+	#SERV span{
+		margin-left: 23px;
+	}
+
+#CL span{
+		margin-left: 27px;
+	}
+
+.ones-list {
+	position: relative;
+		height:80px;
+		max-width:1000px;
+		width: 200%;
+		margin: 0 auto;
+		margin-top: -100px;
+	}
+	.one{
+		float: left;
+		color: #ffd220;
+		font-size:70px ;}
+
+	
+
+	.hash {
+		font-size: 30px;
+	}
+	
+	.ones-text{
+		color: #e1e1e1;
+		font-size: 15px;
+		padding-top: 20px;
+		white-space: nowrap;
+		}
+
+    .one-group{
+    	display: flex;
+    	margin-left: 10px;
+
+    	
+    	.space{
+    		width:150px;
+    		
+    		
+    	}
+    	.learn-more{
+    		color: #3dc6ef;
+    		font-size: 11px;
+    		text-decoration:none;}
+
+   .learn-more:hover{
+   	text-decoration: underline;
+   }
+
+   .footer{
+   	position: relative;
+  margin-top:125px;
+right:660px;
+font-size: 11px}
+
+.footer a{
+	text-decoration: none;
+	color:#808080 ;
+}
+
+.footer a:hover{
+	text-decoration: underline;
+}
+#footer-dell-tec{
+	color: #e1e1e1;
+	white-space: nowrap;
+
+}
+
+.rest{
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	position: absolute;
+	bottom:-10px;
+	left:320px;
+
+}
+
+ .footer span{
+ 	color: #808080;
+ 	white-space: nowrap;
+ }
